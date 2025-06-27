@@ -1,32 +1,17 @@
-🔧 Architecting Scalable Medical Imaging Platforms with AWS HealthImaging 🧠☁️
+👋 Welcome to My AWS Knowledge Hub
+I'm a certified AWS Solutions Architect – Professional and AWS DevOps Engineer – Professional, passionate about designing scalable, secure, and cost-effective cloud solutions.
 
-As healthcare organizations face exponential growth in imaging data, traditional PACS systems are hitting their limits. At the intersection of cloud architecture and clinical innovation, AWS HealthImaging is enabling a new era of scalable, secure, and intelligent imaging workflows.
+This site is a curated collection of my learnings, real-world implementations, and technical deep dives across the AWS ecosystem. My goal is to help cloud practitioners, architects, and developers accelerate their AWS journey through practical, hands-on content.
 
-Here’s a breakdown of a recent architecture I implemented for a healthcare provider:
+🔍 What You’ll Find Here:
+✅ Architecture blueprints and deployment patterns
+🏥 Healthcare-specific AWS solutions (e.g., AWS HealthImaging, HealthLake, FHIR)
+🧠 AI/ML workflows using SageMaker and Bedrock
+🛠️ Infrastructure as Code with Terraform, CloudFormation, and CDK
+🔐 Security, compliance, and DevSecOps best practices
+🚀 CI/CD automation and DevOps strategies
+📊 Real-time analytics and data lake architectures
+🌍 Global deployments, edge services, and multi-region design
+Whether you're building your first Lambda function or architecting a multi-region healthcare platform, I hope this site provides value and sparks new ideas.
 
-🧱 Core Architecture:
-
-AWS HealthImaging: DICOM-native, low-latency image storage and retrieval
-Amazon S3: Lifecycle-managed archival of imaging data
-Amazon EventBridge + AWS Lambda: Event-driven ingestion and metadata extraction
-Amazon SageMaker: ML inference for anomaly detection and triage
-Amazon Bedrock: Generative AI for radiology report summarization
-Amazon HealthLake: FHIR-compliant integration with EHR systems
-Amazon CloudWatch + AWS X-Ray: Observability and performance tracing
-🔐 Security & Compliance:
-
-HIPAA-eligible services with encryption at rest and in transit
-IAM-based fine-grained access control for clinical and research teams
-Audit logging via AWS CloudTrail
-📊 Performance Gains:
-
-70% reduction in image retrieval latency
-40% lower storage costs via intelligent tiering
-Real-time collaboration across radiology teams in multiple regions
-🧠 Next Steps:
-
-Integrating FHIRcast for real-time context sharing across clinical apps
-Exploring Amazon Q in QuickSight for natural language analytics on imaging metadata
-If you're working on cloud-native imaging, AI in diagnostics, or healthcare data interoperability, I’d love to connect and exchange ideas.
-
-#AWS #HealthTech #AWSHealthImaging #CloudArchitecture #DICOM #FHIR #Serverless #HIPAA #SageMaker #Bedrock #HealthcareInnovation #DigitalHealth #RadiologyAI
+Let’s build better in the cloud—together.
