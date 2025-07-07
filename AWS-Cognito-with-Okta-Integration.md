@@ -73,3 +73,10 @@ Use Cognito Hosted UI or custom UI to initiate login.
 4. (Optional) Skip User Pool Account Creation
 Cognito can be configured to not persist users in the user pool by using federated identities (Identity Pools) instead.
 This is useful if you only need temporary AWS credentials and don’t want to manage user profiles.
+
+
+🧠 Key Considerations
+Security: Use signed SAML assertions or OIDC tokens.
+User Attributes: Ensure the external IdP sends required claims (email, name, etc.).
+Multi-Tenant Support: You can configure multiple IdPs in Cognito, one per external org.
+User Management: If you need to manage user roles or permissions, consider mapping groups or roles from the IdP.
