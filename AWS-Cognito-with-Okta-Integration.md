@@ -34,3 +34,42 @@ Verify that the user is redirected back to Cognito and logged in.
 Use OIDC instead of SAML: Okta also supports OIDC, which can simplify integration.
 Group-based access control: Map AD groups to Cognito groups via Okta.
 Custom UI: Use Cognito’s hosted UI or build your own with Amplify or other frameworks.
+
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+A multi-tenant identity federation scenario where:
+
+Your application uses Amazon Cognito for authentication.
+External organizations (your customers or partners) want to use their own Active Directory (AD) for login.
+They do not want to create separate accounts in your Cognito user pool.
+This is a common use case, and the solution is to federate Cognito with external identity providers (IdPs) that are connected to those organizations' ADs.
+
+✅ Recommended Architecture
+External Organization connects their AD to Okta (or Azure AD, ADFS, etc.).
+Okta acts as a SAML or OIDC IdP.
+You configure Cognito to federate with Okta using SAML or OIDC.
+Users from the external organization authenticate via their AD → Okta → Cognito.
+Cognito issues tokens to your app without creating a user in the user pool (optional, depending on your needs).
+
+🔧 Implementation Steps
+
+1. External Org Sets Up Okta with AD
+They install the Okta AD Agent to sync users from their AD.
+They expose Okta as a SAML or OIDC IdP.
+
+2. You Configure Cognito to Trust Okta
+In your Cognito User Pool:
+Go to Federation > Identity providers.
+Choose SAML or OIDC.
+Enter metadata from the external org’s Okta instance.
+Set up attribute mapping (e.g., email, name, groups).
+3. Configure App Client Settings
+Enable the new IdP in your App Client settings.
+Set up callback URLs and sign-out URLs.
+Use Cognito Hosted UI or custom UI to initiate login.
+
+4. (Optional) Skip User Pool Account Creation
+Cognito can be configured to not persist users in the user pool by using federated identities (Identity Pools) instead.
+This is useful if you only need temporary AWS credentials and don’t want to manage user profiles.
