@@ -80,3 +80,6 @@ Security: Use signed SAML assertions or OIDC tokens.
 User Attributes: Ensure the external IdP sends required claims (email, name, etc.).
 Multi-Tenant Support: You can configure multiple IdPs in Cognito, one per external org.
 User Management: If you need to manage user roles or permissions, consider mapping groups or roles from the IdP.
+
+
+
